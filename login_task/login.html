@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Login page</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+            #card1{
+                border: 2px solid black;
+                padding: 20px;
+                background-color:pink;
+                margin: auto;
+                height: 100px;
+                width: 300px;
+                border-radius: 10px;
+            }
+            .a{
+                margin: 20px;
+                padding: 5px;
+            }
+            body{
+                background-color: rgb(181, 218, 15);
+            }
+        </style>
+    </head>
+    <body>
+        <center>
+            <h1>---Welcome to Login page---</h1>
+            <div id="card1">
+                <label for="user" class="a">Username:</label>
+                <input type="text" id="user_name">
+                <br>
+                <br>
+                <label for="pass" class="a">Password:</label>
+                <input type="text" id="password">
+                <br>
+                <br>
+                <button onclick="submit()">Login</button>
+            </div>
+        </center>
+    <script src="login.js"></script>
+    </body>
+</html>
